@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <meta name="description" content="平面设计作品集 — 项目详情">
+  <meta property="og:title" content="PORTFOLIO · 平面设计作品集">
+  <meta property="og:description" content="品牌视觉 · 包装设计 · 新媒体视觉 · 活动营销">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233b82f6'/><text x='16' y='23' text-anchor='middle' font-size='20' font-family='system-ui' font-weight='700' fill='white'>P</text></svg>">
+
+  <title>项目详情 — PORTFOLIO</title>
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 加载进度条 ========== -->
+  <div class="loader-bar" id="loaderBar"></div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">PORTFOLIO</a>
+    <ul class="nav__list">
+      <li><a href="index.html#about" class="nav__link">关于</a></li>
+      <li><a href="index.html#works" class="nav__link">作品</a></li>
+      <li><a href="index.html#skills" class="nav__link">技能</a></li>
+      <li><a href="index.html#contact" class="nav__link">联系</a></li>
+    </ul>
+  </nav>
+
+  <main class="project-detail" id="projectDetail">
+    <!-- JS 动态渲染 -->
+  </main>
+
+  <!-- 回到顶部 -->
+  <button class="back-to-top" id="backToTop" aria-label="回到顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- 手机 Mockup 弹窗 -->
+  <div class="mockup-overlay" id="mockupOverlay">
+    <div class="mockup-container">
+      <button class="mockup-close" id="mockupClose" aria-label="关闭">&times;</button>
+      <div class="mockup-phone">
+        <div class="mockup-phone__notch"></div>
+        <div class="mockup-phone__screen" id="mockupScreen">
+          <img src="" alt="长图预览" id="mockupImage">
+        </div>
+      </div>
+      <div class="mockup-hint">↑ 在手机框内滑动查看完整长图</div>
+    </div>
+  </div>
+
+  <!-- 全屏灯箱 -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="关闭">&times;</button>
+    <img src="" alt="" id="lightboxImage">
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
